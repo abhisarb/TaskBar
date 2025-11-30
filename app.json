@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "react-native-app",
+    "slug": "react-native-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "scheme": "reactnativeapp",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "959d423b-0568-4999-a3a6-1bec65ae2116"
+      }
+    },
+    "android": {
+      "package": "com.abhisarb85.reactnativeapp"
+    }
+  }
+}
